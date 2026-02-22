@@ -1,0 +1,14 @@
+Authentication => user kon hai
+
+Authorization => user kya kya kar skta
+
+Validation => Data ka format check karna
+
+Verification => Data sahi hai ya nahi
+
+Cookie storage is present in client's browser. Server can read and write to this
+cookie storage using cookie parser.
+
+2 properties of hashing:
+i. Same input hamesa same output generate karega
+ii. Hash wapis se plain text me convert nhi ho skta
